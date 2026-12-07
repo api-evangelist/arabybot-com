@@ -1,0 +1,30 @@
+aid: arabybot-com
+name: ArabyBot
+description: 'ArabyBot is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/arabybot-com/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-07'
+modified: '2026-12-07'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://arabybot.com
+- type: Documentation
+  url: https://arabybot.com/developers
+x-submission-notes: 'Arabic-first omnichannel messaging (WhatsApp/IG/Messenger/TikTok) + AI agents; Cairo,
+  Official Meta Business Partner. OpenAPI https://arabybot.com/openapi.json = ArabyBot WhatsApp OTP API
+  (server app.arabybot.com, 5 paths: /wa_otp_api/send, verify, resend, status/{request_id}, ping); llms.txt;
+  pricing https://arabybot.com/pricing?lang=en'
+x-submission-probe: root 200, invented 404, /openapi.json 200 json, /llms.txt 200
