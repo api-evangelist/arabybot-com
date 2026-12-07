@@ -64,5 +64,117 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-ArabyBot is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://arabybot.com
+ArabyBot provides an Arabic-first omnichannel messaging platform that integrates WhatsApp, Instagram, Facebook Messenger, and TikTok, powered by AI agents. The service offers chatbot automation, AI-driven advertising, OTP verification, and a unified inbox for businesses across the Middle East and North Africa. It includes e‑commerce integration, customizable templates, and analytics, enabling merchants to sell and support customers directly within chat apps. Official Meta Business Partner, ArabyBot targets enterprises seeking localized conversational commerce solutions.
+
+**Areas:** Messaging · AI · WhatsApp · Instagram · Facebook-Messenger · TikTok · E-commerce
+
+## ArabyBot on APIs.io
+
+Everything profiled for ArabyBot is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/arabybot-com/](https://apis.io/providers/arabybot-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [WhatsApp OTP API](https://apis.io/apis/arabybot-com/whatsapp-otp-api/) — ArabyBot WhatsApp OTP API for sending and verifying one‑time codes over WhatsApp.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [ArabyBot Agentic Access](https://apis.io/agentic-access/arabybot-com/arabybot-com-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [ArabyBot API Rules](https://apis.io/rules/arabybot-com/arabybot-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [ArabyBot Authentication](https://apis.io/security/arabybot-com/arabybot-com-authentication/)
+- [ArabyBot Domain Security](https://apis.io/security/arabybot-com/arabybot-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [ArabyBot Plans Pricing](https://apis.io/plans/arabybot-com/arabybot-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://arabybot.com)
+- [Documentation](https://arabybot.com/developers)
+- [Getting started](https://arabybot.com/guides/auto-comment-bot)
+- [Pricing](https://arabybot.com/pricing)
+- [Support](https://arabybot.com/contact)
+- [Changelog](https://arabybot.com/changelog)
+- [Security](https://arabybot.com/security)
+- [Terms of service](https://app.arabybot.com/home/terms_use)
+- [Privacy policy](https://app.arabybot.com/home/privacy_policy)
+
+## API Evangelist rating
+
+**Kin Score 43.0** — developing · rubric 0.30.0 · scored 2026-12-07
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.9 |
+| Contract quality | 0.0 |
+| Contract governance | 79.1 |
+| Operational transparency | 23.8 |
+| Developer ergonomics | 45.2 |
+| Access clarity | 59.1 |
+
+**Agent readiness 32.0** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 22.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/arabybot-com/](https://apis.io/providers/arabybot-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for ArabyBot: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/arabybot-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
